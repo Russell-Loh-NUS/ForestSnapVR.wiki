@@ -3,7 +3,7 @@
 Inside this wiki, you will find our documentation for our project.
 
 ## Description
-Forest Snap VR is a VR game on the Google Cardboard for Android that puts the player in a role of a photographer aiming to capture the creatures of the forest habitat. Players are able to look around the environment using the Google Cardboard and click on the button to “capture” photos of the creatures in the environment. These creatures move quickly and the player has to take a photo of them before they escape! Photos rewards the player with points and players try their best to get the highest score in the allocated time.
+Forest Snap VR is a VR game on the Google Cardboard for Android that puts the player in a role of a photographer aiming to capture the creatures of the forest habitat. 
 
 The purpose of our project is to create an immersive virtual environment using Virtual Reality(VR) Technology with the use of Google Cardboard and an Android Smartphone. Forest Snap VR aims to increase the interactivity of the player with the virtual environment by putting them into character with their avatar. Inspired by the 360° nature videos and games such as Pokemon Snap, we decided to use VR to enhance the user’s participatory affordance in photography games by immersing them in a virtual world where players are able to virtually take photos of creatures with their own actions! Instead of being merely limited to a joystick controller, the player is able to use their own vision to actively seek out for these creatures and take the perfect shot.
 
