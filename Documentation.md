@@ -17,5 +17,5 @@ GvrControllerMain and GvrEditorEmulator are for camera control testing inside th
 GvrHeadset is the main script that initialises a headset display.
 GvrEventSystem handles the event system for any raycast performed.
 GvrReticlePointer creates the reticle seen in the game for the player to use and GvrControllerPointer performs the raycasting function. Raycasting is when the camera fires a laser to detect any object that comes in contact with it so that you can interface with said object.
-![](https://imgur.com/a/nBv0MJ9)
+![VR camera setup](https://imgur.com/a/nBv0MJ9)
 
