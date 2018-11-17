@@ -22,6 +22,6 @@ Russell: Creature movement & spawning, Level Design, Assets & Animation
 6. https://assetstore.unity.com/packages/3d/characters/humanoids/mking-47069
 7. https://assetstore.unity.com/packages/3d/characters/animals/golden-tiger-55797
 8. https://assetstore.unity.com/packages/3d/vegetation/foliage-pack-free-66155
-9. https://github.com/googlevr/gvr-unity-sdk/releases   
+9. Google VR Unity SDK (https://github.com/googlevr/gvr-unity-sdk/releases)   
 10. Camera Shutter Click 03 (from https://soundjay.com) 
 11. Sunny Day (from http://soundbible.com) 
