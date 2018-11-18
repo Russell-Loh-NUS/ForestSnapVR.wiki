@@ -17,8 +17,8 @@ Gabriel: VR Look input controls, Scoring System, Sound
 Russell: Creature movement & spawning, Level Design, Assets & Animation, Improvements
 
 #### Documentation
-Page 1: Gabriel Chia  
-Page 2: Russell Loh
+Page 1 Done by: Gabriel Chia  
+Page 2 Done by: Russell Loh
 
 ## Credits
 1. https://assetstore.unity.com/packages/essentials/tutorial-projects/book-of-the-dead-environment-121175
