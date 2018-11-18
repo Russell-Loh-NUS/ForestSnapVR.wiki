@@ -20,6 +20,9 @@ Russell: Creature movement & spawning, Level Design, Assets & Animation, Improve
 Page 1 Done by: Gabriel Chia  
 Page 2 Done by: Russell Loh
 
+## License
+<a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>.
+
 ## Credits
 1. https://assetstore.unity.com/packages/essentials/tutorial-projects/book-of-the-dead-environment-121175
 2. https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633
