@@ -3,6 +3,8 @@
 Inside this wiki, you will find our documentation for our project.
 Navigate using the '_Pages_' tab found on the right of this wiki.
 
+[Watch our video trailer here!](https://youtu.be/sUsVnyljJgo)
+
 ## Description
 Forest Snap VR is a VR game using the Google Cardboard for Android that puts the player in a role of a photographer aiming to capture the creatures of the forest habitat. 
 
