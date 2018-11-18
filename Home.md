@@ -11,7 +11,7 @@ The project is built using the Unity Engine and exported into an Android package
 
 ## Workload
 Gabriel: VR Look input controls, Scoring System, Sound  
-Russell: Creature movement & spawning, Level Design, Assets & Animation
+Russell: Creature movement & spawning, Level Design, Assets & Animation, Improvements
 
 ## Credits
 1. https://assetstore.unity.com/packages/essentials/tutorial-projects/book-of-the-dead-environment-121175
